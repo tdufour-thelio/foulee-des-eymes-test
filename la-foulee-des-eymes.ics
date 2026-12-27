@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//La Foulee des Eymes//Site web//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edition-20270613@lafouleedeseymes.fr
+DTSTAMP:20261118T172909Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:La Foulée des Eymes - course nature solidaire
+LOCATION:Stade et salle polyvalente de Saint-Nazaire-les-Eymes (Isère)
+DESCRIPTION:Courir ensemble\, au pied de la Chartreuse\, pour la recherche.
+  Programme\, épreuves et inscriptions : https://lafouleedeseymes.fr/ (hor
+ aires à confirmer sur le site).
+URL:https://lafouleedeseymes.fr/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
